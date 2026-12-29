@@ -21,7 +21,7 @@ jobs:
       - run: npx playwright install chromium
       - run: npm run e2e:chromium
       - run: cargo clippy --workspace --all-targets -- -D warnings
-      - run: cargo test --workspace
+      - run: cargo test --workspace --no-fail-fast
       - if: runner.os == 'Windows'
         run: npx tauri build --bundles nsis
       - if: runner.os == 'Windows'

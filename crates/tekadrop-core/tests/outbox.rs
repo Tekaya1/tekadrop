@@ -61,18 +61,21 @@ async fn missing_files_are_reported_not_hidden() {
     assert_eq!(outbox.list()[0].state, State::Unreadable);
 }
 
+/// Windows really takes the room, so less there, but more than 32 bits hold.
+const HUGE: u64 = if cfg!(windows) { 5 << 30 } else { 50 << 30 };
+
 #[tokio::test]
 async fn size_of_a_huge_file_is_read_without_reading_the_file() {
     let dir = tempfile::tempdir().unwrap();
     let path = dir.path().join("big.iso");
     std::fs::File::create(&path)
         .unwrap()
-        .set_len(50 * 1024 * 1024 * 1024)
+        .set_len(HUGE)
         .unwrap();
     let outbox = Outbox::new(|| {});
     outbox.add([path]);
     settle(&outbox).await;
-    assert_eq!(outbox.list()[0].bytes, 50 * 1024 * 1024 * 1024);
+    assert_eq!(outbox.list()[0].bytes, HUGE);
 }
 
 #[cfg(unix)]

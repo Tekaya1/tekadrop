@@ -39,7 +39,6 @@ On a small two-core server, both devices on the same machine:
 - Windows: clipboard watching with real programs, tray icon, notifications, firewall question, sleep and wake.
 - **Android:** 0.10.0 was used on one real phone. Other makers and versions are open; see the list in ANDROID.md.
 - **The Microsoft Store package:** never installed. Start-up, notifications and the taken-over data have to be tried there.
-- **The Windows mark** on a real Windows. Wine cannot keep such marks.
 - macOS. Wayland desktops: clipboard watching there needs XWayland.
 - An outside security review.
 - The CI and release workflows have not run yet.
