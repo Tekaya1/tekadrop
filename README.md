@@ -13,6 +13,12 @@ TekaDrop moves files, folders, copied text, pictures and notes between your own 
 
 **[User guide](docs/GUIDE.md)** · **[Guide en français](docs/GUIDE.fr.md)** · **[Security](docs/SECURITY.md)** · **[Roadmap](docs/ROADMAP.md)**
 
+## Download
+
+**[Get the latest version](https://github.com/Tekaya1/tekadrop/releases)**: the `setup.exe` for Windows 10 and 11, the `.apk` for Android 8 and newer.
+
+The Windows installer is not signed yet, so SmartScreen may warn: choose **More info**, then **Run anyway**.
+
 ## What it does
 
 | | |

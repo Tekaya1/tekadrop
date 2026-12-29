@@ -1,7 +1,7 @@
 name: Release
-on:
-  push:
-    tags: ["v*"]
+# Started by hand only (Actions, Release, Run workflow), so that publishing a
+# release never adds files that nobody has tried.
+on: workflow_dispatch
 permissions:
   contents: write
 jobs:
@@ -35,7 +35,7 @@ jobs:
           APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         with:
-          tagName: ${{ github.ref_name }}
-          releaseName: TekaDrop ${{ github.ref_name }}
+          tagName: v__VERSION__
+          releaseName: TekaDrop __VERSION__
           releaseDraft: true
           args: ${{ matrix.args }}

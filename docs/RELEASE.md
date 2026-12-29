@@ -3,7 +3,7 @@
 1. Set the version in `Cargo.toml` and `package.json`, and describe it in `docs/ROADMAP.md`.
 2. Run all checks from the README. **Always include `npm run e2e:chromium`**: Windows uses Chromium, and version 0.1.0 worked on Linux only.
 3. Refresh the licence list: `scripts/third-party.sh`.
-4. Push a tag such as `v0.11.0`. `.github/workflows/release.yml` builds for Windows, Linux and macOS and prepares a **draft** release. Nothing is public until you publish it.
+4. Publish a release on GitHub with the tag `v` and the version, and attach the installer and the APK. For fresh builds for Windows, Linux and macOS, start **Actions, Release, Run workflow** by hand: it prepares a **draft** release, and nothing is public until you publish it.
 5. Build the APK as described in [ANDROID.md](ANDROID.md). The workflow does not, because it must not hold the key.
 
 ## Microsoft Store

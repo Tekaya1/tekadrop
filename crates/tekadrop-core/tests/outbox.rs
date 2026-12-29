@@ -68,10 +68,7 @@ const HUGE: u64 = if cfg!(windows) { 5 << 30 } else { 50 << 30 };
 async fn size_of_a_huge_file_is_read_without_reading_the_file() {
     let dir = tempfile::tempdir().unwrap();
     let path = dir.path().join("big.iso");
-    std::fs::File::create(&path)
-        .unwrap()
-        .set_len(HUGE)
-        .unwrap();
+    std::fs::File::create(&path).unwrap().set_len(HUGE).unwrap();
     let outbox = Outbox::new(|| {});
     outbox.add([path]);
     settle(&outbox).await;
