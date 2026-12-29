@@ -1,0 +1,74 @@
+{
+  "about": "Examples for implementers. All byte strings are lower-case hex. Computed independently in Python and checked by the Rust tests.",
+  "fingerprint": {
+    "subjectPublicKeyInfo": "302a300506032b65700321000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20",
+    "fingerprint": "b570e91749359b37ded3a5db7d05f6e00e91c19144822370cbed215005027e96"
+  },
+  "pairing": {
+    "channel": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "nonceA": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+    "nonceB": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "commitment": "babe72da79c810e49a977f65c7173376f554af7bdad92b78837c740447b37222",
+    "digits": "496738",
+    "linkSecret": "606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f",
+    "linkProof": "e298d70714b474784cad53db406c44a852c39f7d05d6b7015803623eb1f91a9c",
+    "link": "tekadrop://pair/1/b570e91749359b37ded3a5db7d05f6e00e91c19144822370cbed215005027e96/YGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn8/192.168.1.20:47823,10.0.0.5:47823"
+  },
+  "frame": {
+    "message": {
+      "type": "pause"
+    },
+    "bytes": "00000000107b2274797065223a227061757365227d"
+  },
+  "messages": [
+    {
+      "type": "hello",
+      "profile": {
+        "name": "Pixel",
+        "os": "Android 16",
+        "color": "rose",
+        "version": "1.0",
+        "features": [
+          "clipboard",
+          "inbox"
+        ]
+      }
+    },
+    {
+      "type": "pair",
+      "profile": {
+        "name": "Pixel",
+        "os": "Android 16",
+        "color": "rose",
+        "version": "1.0",
+        "features": [
+          "clipboard",
+          "inbox"
+        ]
+      },
+      "linkProof": null
+    },
+    {
+      "type": "transfer",
+      "id": "0b5c9d1e-3f7a-4c2b-9e8d-6a1f2b3c4d5e",
+      "files": 1,
+      "bytes": 5,
+      "entries": 1
+    },
+    {
+      "type": "clipboard",
+      "at": 1798452000000,
+      "bytes": 5
+    },
+    {
+      "type": "item",
+      "id": "0b5c9d1e-3f7a-4c2b-9e8d-6a1f2b3c4d5e",
+      "snippet": false,
+      "tags": [
+        "work"
+      ],
+      "createdAt": 1798452000000,
+      "bytes": 5
+    }
+  ]
+}

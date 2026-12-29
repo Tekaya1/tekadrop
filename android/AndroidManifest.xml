@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Two attributes are newer than the Android files of Ubuntu that this is
+     built with. They are written under the name of an unused older one, and
+     patch-manifest.py puts the real ones in:
+       supportsAssist           requestLegacyExternalStorage
+       scrollIndicators="start"                  foregroundServiceType="connectedDevice" -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.tekadrop.phone">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <!-- The key of this device must not end up in a cloud backup. -->
+    <application
+        android:label="TekaDrop"
+        android:icon="@mipmap/icon"
+        android:theme="@style/App"
+        android:allowBackup="false"
+        android:usesCleartextTraffic="false"
+        android:extractNativeLibs="true"
+        android:supportsAssist="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|uiMode|locale|layoutDirection|fontScale">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="tekadrop" android:host="pair" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ClipActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- Pictures from other devices, for the app in which they are pasted. -->
+        <provider
+            android:name=".Clips"
+            android:authorities="app.tekadrop.phone.clips"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+
+        <service
+            android:name=".TekaDropService"
+            android:exported="false"
+            android:scrollIndicators="start" />
+    </application>
+</manifest>

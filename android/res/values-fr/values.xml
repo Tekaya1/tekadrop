@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_running">Actif en arrière-plan</string>
+    <string name="channel_news">Fichiers et messages</string>
+    <string name="running">Prêt à envoyer et à recevoir</string>
+    <string name="send_clipboard">Envoyer le presse-papiers</string>
+    <string name="quit">Quitter</string>
+    <string name="clipboard_sent">Envoyé à vos appareils</string>
+    <string name="clipboard_empty">Il n’y a rien à envoyer</string>
+    <string name="clipboard_off">Activez d’abord « Partager ce que je copie » dans TekaDrop</string>
+    <string name="nothing_to_open">Aucune application ne peut ouvrir ce fichier. Il est dans Download/TekaDrop.</string>
+    <string name="unreadable">Un fichier n’a pas pu être lu</string>
+    <string name="stopped">TekaDrop ne peut pas fonctionner sur ce téléphone. Signalez-le avec la version d’Android.</string>
+    <string name="picture_failed">Cette image est illisible ou trop grande. Envoyez-la comme fichier.</string>
+</resources>

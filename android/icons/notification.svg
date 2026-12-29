@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="150 170 724 724">
+  <!-- Android only uses the shape and colours it itself. -->
+  <path d="M292 292H732" fill="none" stroke="#fff" stroke-width="120" stroke-linecap="round"/>
+  <path d="M512 404C564 500 660 574 660 684A148 148 0 1 1 364 684C364 574 460 500 512 404Z" fill="#fff"/>
+</svg>

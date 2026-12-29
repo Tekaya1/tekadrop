@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icon_back">#222A41</color>
+    <style name="App" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window</item>
+        <item name="android:colorAccent">#FFAA85</item>
+        <item name="android:statusBarColor">@color/bar</item>
+        <item name="android:navigationBarColor">@color/bar</item>
+    </style>
+    <color name="window">#1A2134</color>
+    <color name="bar">#151B2B</color>
+
+    <string name="channel_running">Running in the background</string>
+    <string name="channel_news">Files and messages</string>
+    <string name="running">Ready to send and receive</string>
+    <string name="send_clipboard">Send clipboard</string>
+    <string name="quit">Quit</string>
+    <string name="clipboard_sent">Sent to your devices</string>
+    <string name="clipboard_empty">There is nothing to send</string>
+    <string name="clipboard_off">Turn on “Share what I copy” in TekaDrop first</string>
+    <string name="nothing_to_open">No app can open this file. It is in Download/TekaDrop.</string>
+    <string name="unreadable">A file could not be read</string>
+    <string name="stopped">TekaDrop cannot run on this phone. Please report it with the Android version.</string>
+    <string name="picture_failed">This picture cannot be read or is too large. Send it as a file.</string>
+</resources>

@@ -1,0 +1,53 @@
+TekaDrop Source-Available Licence, version 1.0
+
+Copyright (c) 2026 Tekaya (https://github.com/Tekaya1). All rights reserved.
+
+This is not an open source licence. The source code is published so that
+anyone can read it and check what the program does. All rights that are not
+expressly given below stay with the copyright holder.
+
+1. What you may do
+
+   a) Read the source code, and link to it.
+   b) Build and run it unchanged on your own devices, for your private use, to
+      study it, or to look for security problems.
+   c) Quote short parts of it in reports, reviews or teaching, naming the
+      author and this repository.
+   d) Use the finished installers that the copyright holder publishes, free of
+      charge, privately and at work, on any number of devices.
+
+   Because the source is hosted on GitHub, its terms also let users there view
+   and fork it on GitHub. Such a fork gives no rights beyond this licence.
+
+2. What you may not do without written permission
+
+   a) Copy, publish, share, sell, rent or sublicense the source code or
+      programs made from it, changed or unchanged.
+   b) Use the source code, or parts of it, in another program or service.
+   c) Publish changed versions or works based on it.
+   d) Offer it to others as a service, or earn money with it.
+   e) Remove or change copyright notices or this licence.
+
+3. Name and logo
+
+   The name TekaDrop and its logo are not licensed. Do not use them for other
+   programs, or in a way that suggests a connection with the author.
+
+4. Other people's work
+
+   Libraries and fonts used by TekaDrop belong to their authors and keep their
+   own licences, listed in THIRD_PARTY.md. This licence does not limit the
+   rights that those licences give you.
+
+5. End of this licence
+
+   If you break these terms, your rights under this licence end at once.
+
+6. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING FITNESS FOR A PARTICULAR PURPOSE. AS FAR AS THE LAW
+   ALLOWS, THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY DAMAGE OR LOSS OF DATA
+   ARISING FROM THE SOFTWARE OR ITS USE.
+
+For any other use, ask for permission: https://github.com/Tekaya1

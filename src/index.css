@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import "@fontsource-variable/schibsted-grotesk";
+
+/*
+  The look of TekaDrop: carbon-copy blue, plus one colour per device.
+  --tone     the colour of a device, for fills (dark text goes on it)
+  --tone-ink the same colour, for text, icons and lines on a surface
+  Set data-tone="..." on any element to give it a device's colour.
+*/
+:root {
+  color-scheme: dark;
+  --bg: #1a2134;
+  --side: #151b2b;
+  --surface: #222a41;
+  --raised: #2d3753;
+  --line: #35405f;
+  --text: #eceff8;
+  --dim: #aab4d0;
+  --faint: #8e9aba;
+  --danger: #ff8f8f;
+  --shade: rgb(10 14 26 / 0.6);
+}
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f0f3f9;
+  --side: #e4e9f4;
+  --surface: #ffffff;
+  --raised: #e9edf6;
+  --line: #d3daea;
+  --text: #1a2134;
+  --dim: #4c5876;
+  --faint: #616c8a;
+  --danger: #b3261e;
+  --shade: rgb(26 33 52 / 0.35);
+}
+[data-tone="apricot"] { --tone: #ffaa85; --tone-ink: #ffaa85; }
+[data-tone="lemon"] { --tone: #f2d06b; --tone-ink: #f2d06b; }
+[data-tone="mint"] { --tone: #7ed8ae; --tone-ink: #7ed8ae; }
+[data-tone="sky"] { --tone: #82c0fa; --tone-ink: #82c0fa; }
+[data-tone="lilac"] { --tone: #c3acfa; --tone-ink: #c3acfa; }
+[data-tone="rose"] { --tone: #f79bb9; --tone-ink: #f79bb9; }
+[data-theme="light"][data-tone="apricot"], [data-theme="light"] [data-tone="apricot"] { --tone-ink: #a8451f; }
+[data-theme="light"][data-tone="lemon"], [data-theme="light"] [data-tone="lemon"] { --tone-ink: #7a5c00; }
+[data-theme="light"][data-tone="mint"], [data-theme="light"] [data-tone="mint"] { --tone-ink: #17704a; }
+[data-theme="light"][data-tone="sky"], [data-theme="light"] [data-tone="sky"] { --tone-ink: #1861a3; }
+[data-theme="light"][data-tone="lilac"], [data-theme="light"] [data-tone="lilac"] { --tone-ink: #6344b8; }
+[data-theme="light"][data-tone="rose"], [data-theme="light"] [data-tone="rose"] { --tone-ink: #a8325f; }
+
+/* The computer window is never this narrow, so this means a phone. */
+@custom-variant phone (@media (max-width: 560px));
+
+@theme inline {
+  --font-sans: "Schibsted Grotesk Variable", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", Consolas, "SF Mono", Menlo, "DejaVu Sans Mono", monospace;
+  --color-bg: var(--bg);
+  --color-side: var(--side);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-dim: var(--dim);
+  --color-faint: var(--faint);
+  --color-danger: var(--danger);
+  --color-shade: var(--shade);
+  --color-tone: var(--tone);
+  --color-tone-ink: var(--tone-ink);
+  --color-ink: #1a2134;
+  --radius-control: 9px;
+  --radius-list: 14px;
+  --radius-panel: 22px;
+}
+
+@layer base {
+  * { border-color: var(--line); }
+  html, body, #root { height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.45;
+    overflow: hidden;
+    user-select: none;
+    cursor: default;
+    -webkit-font-smoothing: antialiased;
+  }
+  input, textarea, [data-selectable] { user-select: text; }
+  h1 { font-size: 27px; font-weight: 650; letter-spacing: -0.022em; line-height: 1.15; }
+  h2 { font-size: 15px; font-weight: 620; letter-spacing: -0.005em; }
+  :focus-visible { outline: 2px solid var(--tone-ink); outline-offset: 2px; }
+  ::selection { background: var(--tone); color: #1a2134; }
+  ::placeholder { color: var(--faint); opacity: 1; }
+  *::-webkit-scrollbar { width: 10px; height: 10px; }
+  *::-webkit-scrollbar-thumb { background: var(--line); border-radius: 9px; border: 3px solid transparent; background-clip: padding-box; }
+}
+
+/* Files over the window: the cable wakes up. */
+@keyframes flow { to { stroke-dashoffset: -28; } }
+.cable-live { stroke-dasharray: 10 18; animation: flow 0.7s linear infinite; }
+@keyframes appear { from { opacity: 0; transform: scale(0.98); } }
+.appear { animation: appear 0.13s ease-out; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

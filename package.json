@@ -1,0 +1,43 @@
+{
+  "name": "tekadrop",
+  "private": true,
+  "version": "0.12.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Tekaya (https://github.com/Tekaya1)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "app": "tauri dev",
+    "app:build": "tauri build",
+    "e2e": "node tests/e2e/walkthrough.mjs",
+    "e2e:two": "node tests/e2e/two-devices.mjs",
+    "e2e:chromium": "node tests/e2e/chromium.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/schibsted-grotesk": "^6.0.1",
+    "@tauri-apps/api": "^2.13.0",
+    "cmdk": "^1.1.1",
+    "jsqr": "^1.4.0",
+    "lucide-react": "^1.96.0",
+    "radix-ui": "^1.10.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright": "^1.63.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
